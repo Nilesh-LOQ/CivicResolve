@@ -99,3 +99,18 @@ const allResolved =complaintss.every(complaint =>{
     return complaint.status ==="RESOLVED";
 });
 console.log(allResolved);
+console.log("async practice");
+function orderPizza(callback){
+    console.log("pizzza ordered");
+
+    setTimeout(()=>{
+        console.log("pizza readyy");
+        callback();
+    },6000);
+}
+function eatpizza(){
+    console.log("eating pizza");
+}
+orderPizza(eatpizza);
+console.log("watching tv");
+console.log("chatting with friends");
